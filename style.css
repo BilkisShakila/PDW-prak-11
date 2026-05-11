@@ -1,0 +1,79 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: #EEEDFE;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  width: 460px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(83,74,183,0.15);
+}
+
+.header {
+  background-color: #534AB7;
+  padding: 24px 30px;
+  text-align: center;
+}
+
+.header h3 { color: white; font-size: 18px; }
+.header p  { color: #AFA9EC; font-size: 13px; margin-top: 4px; }
+
+form { padding: 24px 28px; }
+
+form label { font-size: 13px; color: #555; display: block; margin-bottom: 5px; font-weight: 500; }
+
+form input[type="text"],
+form textarea,
+form select,
+form input[type="date"] {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f9f8ff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input:focus, form textarea:focus, form select:focus {
+  border-color: #7F77DD;
+  box-shadow: 0 0 0 3px #EEEDFE;
+}
+
+form input[type="radio"] { accent-color: #534AB7; margin-right: 6px; }
+
+.radio-group { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f9f8ff;
+}
+
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+button {
+  width: 100%;
+  padding: 11px;
+  background-color: #534AB7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button:hover { background-color: #7F77DD; }

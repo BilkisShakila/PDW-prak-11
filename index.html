@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>DOM Javascript</title>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h3>📋 Pendaftaran Peminatan</h3>
+      <p>Isi data diri dan pilih bidang peminatanmu</p>
+    </div>
+    <form action="">
+      <div class="field">
+        <label for="nama">👤 Nama</label>
+        <input type="text" placeholder="Nama lengkap anda" id="nama">
+      </div>
+
+      <div class="field">
+        <label for="nim">🪪 NIM</label>
+        <input type="text" placeholder="NIM anda" id="nim">
+      </div>
+
+      <div class="field">
+        <p class="section-label">Peminatan pada bidang</p>
+        <div class="radio-group">
+          <label class="radio-item">
+            <input type="radio" name="peminatan" value="programming"> 💻 Programming
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="peminatan" value="desain"> 🎨 Desain
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="peminatan" value="jaringan"> 🌐 Jaringan
+          </label>
+          <label class="radio-item">
+            <input type="radio" name="peminatan" value="data"> 📊 Data
+          </label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="alamat">📍 Alamat</label>
+        <textarea placeholder="Tulis alamat mu disini" id="alamat" cols="30" rows="5"></textarea>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="angkatan">🎓 Pilih Angkatan</label>
+          <select id="angkatan">
+            <option value="2019">2019</option>
+            <option value="2020">2020</option>
+            <option value="2021">2021</option>
+            <option value="2022">2022</option>
+            <option value="2023">2023</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="tanggal">📅 Tanggal</label>
+          <input type="date" id="tanggal">
+        </div>
+      </div>
+
+      <button type="submit" onclick="kirimData()">📤 Kirim</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
